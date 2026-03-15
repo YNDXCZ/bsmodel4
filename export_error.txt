@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "D:\APPS\pycharm\Xpythonprojects\best_svm_310\export_onnx.py", line 6, in <module>
+    model = YOLO('best_newdata.pt')
+  File "D:\APPS\anaconda3\envs\sitting_posture\lib\site-packages\ultralytics\engine\model.py", line 97, in __init__
+    self._load(model, task)
+  File "D:\APPS\anaconda3\envs\sitting_posture\lib\site-packages\ultralytics\engine\model.py", line 149, in _load
+    self.model, self.ckpt = attempt_load_one_weight(weights)
+  File "D:\APPS\anaconda3\envs\sitting_posture\lib\site-packages\ultralytics\nn\tasks.py", line 628, in attempt_load_one_weight
+    ckpt, weight = torch_safe_load(weight)  # load ckpt
+  File "D:\APPS\anaconda3\envs\sitting_posture\lib\site-packages\ultralytics\nn\tasks.py", line 567, in torch_safe_load
+    return torch.load(file, map_location='cpu'), file  # load
+  File "D:\APPS\anaconda3\envs\sitting_posture\lib\site-packages\torch\serialization.py", line 809, in load
+    return _load(opened_zipfile, map_location, pickle_module, **pickle_load_args)
+  File "D:\APPS\anaconda3\envs\sitting_posture\lib\site-packages\torch\serialization.py", line 1172, in _load
+    result = unpickler.load()
+  File "D:\APPS\anaconda3\envs\sitting_posture\lib\site-packages\torch\serialization.py", line 1165, in find_class
+    return super().find_class(mod_name, name)
+AttributeError: Can't get attribute 'C3k2' on <module 'ultralytics.nn.modules.block' from 'D:\\APPS\\anaconda3\\envs\\sitting_posture\\lib\\site-packages\\ultralytics\\nn\\modules\\block.py'>
